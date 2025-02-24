@@ -30,8 +30,6 @@ Die Property `display:flex` wird für das Parent Element gesetzt. Die Flexbox An
 </div
 ```
 
-## Überblick
-* <a href="pdf/Flexbox_Repetition.pdf">PDF Slides</a>
 
 ## flex-direction und Achsen 
 Richtung des Layouts: standardmässig werden die Elemente in der Schreibrichtung (bei uns von links nach rechts) ausgelegt. Das ist die Hauptachse. `flex-direction:row` wäre die explizite Angabe dazu. Die Querachse ist dann von oben nach unten.
