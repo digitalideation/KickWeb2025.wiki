@@ -74,4 +74,9 @@ Teil 2<br/>
 Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht behandelt hatten sind freiwillig). <br/>
 
 
+## Tag2
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V2_Document_Flox_BoxModell">Layout: Document Flow und Box Model</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V2_Flexbox">Layout: Flexbox</a>
+
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
