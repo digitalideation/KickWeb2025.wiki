@@ -77,7 +77,8 @@ Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht be
 
 
 ## Tag2
-* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V2_Document_Flox_BoxModell">Layout: Document Flow und Box Model</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V2_Document_Flow_BoxModell">Layout: Document Flow und Box Model</a>
+
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V2_Flexbox">Layout: Flexbox</a>
 
 Aufgabe auf 4.3.:
