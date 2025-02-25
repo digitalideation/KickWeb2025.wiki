@@ -83,7 +83,7 @@ Repetition der Inhalte V1-morgen und V1-nachmittag (diejenigen, die wir nicht be
 Aufgabe auf 4.3.:
 
 * Entwurf figma oder indesign für Desktop und Weiterentwicklung
-* Abgabe PDF oder figm Link auf GitHub im eigenen Ordner
+* Abgabe PDF oder figma Link auf GitHub im eigenen <a href="https://github.com/digitalideation/KickWeb2025/tree/main/Studierende">Ordner hier </a>
 * Repetition der Konzepte
 * Aufbau des Rasters aus dem Design mit Flexbox (erste Annäherung)
 

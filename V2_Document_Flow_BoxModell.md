@@ -1,4 +1,11 @@
-# Document Flow
+## Default Browser Styles
+Wenn ihr kein CSS integriert, so werden dennoch nicht alle Elemente auf dieselbe Art von den Browsern dargestellt. Text in `h1` ist grösser als in `p`, Links sind unterstrichen, alle `h1`
+bis `h6` haben Abstände (margin, padding) zu den folgenden Elementen. Diese Darstellung – ohne CSS – folgt den Default Browser Styles. https://www.w3schools.com/cssref/css_default_values.php
+<br/>
+Wenn wir nun am Layout arbeiten, so müssen wir wissen, was das Default Verhalten ist und wie wir es verändern können.<br/>
+Zwei Konzepte sind dabei besonders wichtig: der Document Flow und das Box Modell. Beide werden hier kurz erklärt.<br/>
+
+## Document Flow
 Der Document Flow ist die Anordnung der Seitenelemente, wie sie durch die Positionierungsanweisungen und die Reihenfolge der HTML-Anweisungen definiert ist, d. h. wie die verschiedenen Elemente den Platz einnehmen und sich umeinander anordnen. Ohne CSS Anweisungen orientiert sich der Document Flow an der Textausrichtung (Westeuropäisch von links nach rechts und oben nach unten). 
 
 Beispiel Document Flow und Textausrichtung
