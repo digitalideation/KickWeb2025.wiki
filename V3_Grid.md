@@ -64,50 +64,6 @@ Grideinteilungen können mit jeder beliebigen Längeneinheit definiert werden. G
 Im zweiten Beispiel wird `fr` mit fixem Mass kombiniert: vom verfügbaren Platz gehen fix 200px an die erste Spalte (bzw. Zeile). Vom restlichen Platz bekommen die zweite und dritte je die Hälfte. Ein Use Case dazu könnte ein Logo sein, dem man im Grid eine fixe Spaltenbreite zuweist. Die restlichen Spalten wären flexibel. <br/>
 Ausgezeichnetes Grid Cheatsheet: https://yoksel.github.io/grid-cheatsheet/
 
-## Layout Areas definieren (Exkurs, andere Version des Aufbaus Grid)
-<img src="images/grid-areas.png" width="600"/><br/>
-
-
-```css
- .parent {
-            display: grid;
-            grid-template-areas:
-                "head head head"
-                "aside main main"
-                "aside foot foot";
-        }
-
-```
-Über die property `grid-template-areas`kann man Layoutbereiche festlegen und benennen. Im obigen Beispiel ein Raster von 3*3 Feldern. Im CSS wird Zeile für Zeile aufgeführt, jeder Begriff steht für eine Spalte. Soll eine Feld leer bleiben, so setzt man einen Punkt. Im Bsp. unten ist das erste Feld der mittleren Zeile leer.
-```css
- .parent {
-            display: grid;
-            grid-template-areas:
-                "head head head"
-                ". main main"
-                "foot foot foot";
-        }
-
-```
-Dann kann einer Klasse ein Bereich zugewiesen werden.
-
-```css
-.header {
-            grid-area: head;
-        }
-
-.aside {
-            grid-area: aside;
-        }
-
-.main {
-            grid-area: main;
-        }
-
-.footer {
-            grid-area: foot;
-        }
-```
 ***
 # Übungen 
 Praxis: Mache die vier Übungen auf Mozilla. https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Grid_skills 
@@ -122,7 +78,7 @@ https://cssgridgarden.com/#de <br/>
 
 # Tutorial Plakat bauen
 In diesem Tutorial baut ihr das untenstehende Typoplakat von Josef Müller Brockmann mit der Überlagerung der beiden Wörter in CSS Grid auf.<br/>
-<img src="images/typo-grid-vorlage.png" width="400"/><br/>
+<img src="images/typo-grid-vorlage.jpg" width="400"/><br/>
 
 Grid erstellen, wir nehmen die Einheit `vw`, um die Grösse der Einteilungen abhängig vom Viewport zu machen. Für die Zeilen nehmen wir ebenfalls `vw`, damit sich der Raster flexibel in Bezug auf eine Grösse verhaltet. So können wir sicherstellen, dass die Proportionen der Grideinheiten konsistent bleiben, wenn sich die Fenstergrösse ändert. Die Vermassung der Vorlage ergab ein Verhältnis von Breite zu Höhe von 1.3, das ergibt 14:1.3 -> gerundet 10.75 <br/>
 Um die Helvetica zu ersetzen, nehmen wir die Roboto. Die Fontgrösse machen wir hier ebenfalls abhängig vom Viewport (nicht zu empfehlen für Laufschrift). Für die Grösse ergibt das Pröbeln `32vw`. 

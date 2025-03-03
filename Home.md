@@ -91,13 +91,14 @@ Aufgabe auf 4.3.:
 
 ## Tag3
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Grid">Layout: Grid</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Transform">CSS Transformationen</a>
+* <a href="https://di-wiki.ch/di/ba24/deweb/ide/setup-editor-with-ai">Code Pilot installieren (Anleitung von Marc auf DI Wiki)</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Kombination_fixe-flexibleMasse">Special fixe und flexible Masse und Manipulation von Content (erhöhter Komplexitätsgrad, freiwillig) </a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Pfade">HTML Adressierung, File Pfade </a>
 
 
-Aufgabe auf 4.3.:
-
-* Entwurf figma oder indesign für Desktop und Weiterentwicklung
-* Abgabe PDF oder figma Link auf GitHub im eigenen <a href="https://github.com/digitalideation/KickWeb2025/tree/main/Studierende">Ordner hier </a>
-* Repetition der Konzepte
-* Aufbau des Rasters aus dem Design mit Flexbox (erste Annäherung)
+Aufgabe auf 17.3., 12:00:<br/>
+* File Pfade selbständig erarbeiten 
+* Abgabe Sprint 1 (17.3. 12:00) fluide Version in html/css + 3 statische Entwuerfe responsives Verhalten (Figma, InDesign, u.a.)
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
