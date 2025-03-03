@@ -100,5 +100,10 @@ Aufgabe auf 4.3.:
 Aufgabe auf 17.3., 12:00:<br/>
 * File Pfade selbständig erarbeiten 
 * Abgabe Sprint 1 (17.3. 12:00) fluide Version in html/css + 3 statische Entwuerfe responsives Verhalten (Figma, InDesign, u.a.)
+Beispiele 2024 
+* https://busiii.github.io/KickWeb/Sprint1_Final_Jennifer_Beeler_Kickweb_fs24/index.html
+* https://dariofot.github.io/kickweb/sprint-1/plakat-v5-fluid/plakat
+* https://blublex.github.io/KickWeb24/sprint1/sprint1.html
+
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
