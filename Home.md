@@ -88,4 +88,16 @@ Aufgabe auf 4.3.:
 * Repetition der Konzepte
 * Aufbau des Rasters aus dem Design mit Flexbox (erste Annäherung)
 
+
+## Tag3
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Grid">Layout: Grid</a>
+
+
+Aufgabe auf 4.3.:
+
+* Entwurf figma oder indesign für Desktop und Weiterentwicklung
+* Abgabe PDF oder figma Link auf GitHub im eigenen <a href="https://github.com/digitalideation/KickWeb2025/tree/main/Studierende">Ordner hier </a>
+* Repetition der Konzepte
+* Aufbau des Rasters aus dem Design mit Flexbox (erste Annäherung)
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
