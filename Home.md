@@ -93,17 +93,21 @@ Aufgabe auf 4.3.:
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Grid">Layout: Grid</a>
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Transform">CSS Transformationen</a>
 * <a href="https://di-wiki.ch/di/ba24/deweb/ide/setup-editor-with-ai">Code Pilot installieren (Anleitung von Marc auf DI Wiki)</a>
-* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Kombination_fixe-flexibleMasse">Special fixe und flexible Masse und Manipulation von Content (erhöhter Komplexitätsgrad, freiwillig) </a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Kombination_fixe-flexibleMasse">Special (erhöhter Komplexitätsgrad, freiwillig): fixe und flexible Masse und Manipulation von Content  </a>
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V3_Pfade">HTML Adressierung, File Pfade </a>
 
 
 Aufgabe auf 17.3., 12:00:<br/>
+* Inhalte Tag 1-3 repetieren
 * File Pfade selbständig erarbeiten 
 * Abgabe Sprint 1 (17.3. 12:00) fluide Version in html/css + 3 statische Entwuerfe responsives Verhalten (Figma, InDesign, u.a.)
 Beispiele 2024 
 * https://busiii.github.io/KickWeb/Sprint1_Final_Jennifer_Beeler_Kickweb_fs24/index.html
 * https://dariofot.github.io/kickweb/sprint-1/plakat-v5-fluid/plakat
 * https://blublex.github.io/KickWeb24/sprint1/sprint1.html
+
+## Tag4
+Selbstudium, Support Slots online (freiwillig), ihr könnt euch eintragen. https://docs.google.com/spreadsheets/d/127w9X5PqWjeVNoxKBpzDmc36McFvR-edbj_82FoZh1c/edit?usp=sharing
 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
