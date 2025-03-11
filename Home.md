@@ -115,6 +115,8 @@ https://docs.google.com/spreadsheets/d/127w9X5PqWjeVNoxKBpzDmc36McFvR-edbj_82FoZ
 Interaktionen, Animationen
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V5_Transition">Transition</a>
 * <a href="https://github.com/digitalideation/KickWeb2025/wiki/V5_Animations">Animation</a>
+
+
 Git, GitHub
 * Git, GitHub
 
