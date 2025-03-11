@@ -107,7 +107,15 @@ Beispiele 2024
 * https://blublex.github.io/KickWeb24/sprint1/sprint1.html
 
 ## Tag4
-Selbstudium, Support Slots online (freiwillig), ihr könnt euch eintragen. https://docs.google.com/spreadsheets/d/127w9X5PqWjeVNoxKBpzDmc36McFvR-edbj_82FoZh1c/edit?usp=sharing
+Selbstudium, Support Slots online (freiwillig), ihr könnt euch eintragen. <br/>
+https://docs.google.com/spreadsheets/d/127w9X5PqWjeVNoxKBpzDmc36McFvR-edbj_82FoZh1c/edit?usp=sharing
 
+
+## Tag5
+Interaktionen, Animationen
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V5_Transition">Transition</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V5_Animations">Animation</a>
+Git, GitHub
+* Git, GitHub
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)

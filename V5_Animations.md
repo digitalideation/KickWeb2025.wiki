@@ -93,18 +93,6 @@ Generiere pro Buchstabe eine Animation, die dreimal wiederholt wird und dann auf
 Welche Eigenschaften willst du animieren? Farbe, Transparenz, Position?
 
 
-## Aufgabe auf 4. Oktober
-* Eine Mikro-CSS-Animation für das eigene Projekt entwickeln (Typo, Bild, Aufbau von Layout Elementen). 
-Es kann etwas sehr einfaches sein!  
-* -> Überlegt euch, wie die Animation inhaltlich und formal eure Gestaltungselemente bereichert.
-
-Inspirationen findet ihr auch auf: 
-
-* https://swissincss.com/
-* https://codepen.io/mrdanielschwarz/pen/vYaLmeZ (Animation Grid)
-* https://codepen.io/coderthegreat/pen/djvQXK (Animation Typo)
-* https://codepen.io/petebarr  (nicht von den Technologien her)
-
 
 ## Online Animation generieren
 https://animista.net/
