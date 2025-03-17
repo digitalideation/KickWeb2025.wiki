@@ -89,9 +89,10 @@ animation: 3s ease-in 1s 2 reverse both paused slidein;
 Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_animations1 <br/><br/>
 <img src="images/smiths.gif" width="300"/><br/>
 
-Generiere pro Buchstabe eine Animation, die dreimal wiederholt wird und dann auf dem Endpunkt stehen bleibt. Tipp: `animation-fill-mode: forwards;` 
+1. Generiere pro Buchstabe eine Animation, die dreimal wiederholt wird und dann auf dem Endpunkt stehen bleibt. Tipp: `animation-fill-mode: forwards;` 
 Welche Eigenschaften willst du animieren? Farbe, Transparenz, Position?
 
+2. Mache eine Kopie deiner Transition Animation und lass die Animation nun getimt mit keyframes laufen. 
 
 
 ## Online Animation generieren

@@ -22,6 +22,7 @@ Du wirst feststellen, dass der Zustandswechsel abrupt vollzogen wird – ohne Ü
 Übersicht über alle Pseudoklassen:
 https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo- classes
 
+## Steuerung von Übergangseffekten
 ### transition-property
 Die CSS-Eigenschaft transition-property legt die CSS- Eigenschaften fest, auf die ein Übergangseffekt angewendet werden soll. 
 
@@ -98,6 +99,9 @@ Die Transition Properties müssen im Default State des Elements definiert werden
 ```
 
 ### Üben
-Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_transitions1 <br/><br/>
+1. Arbeite dich zur Repetition durch diese Übungen durch: https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_transitions1 <br/>
 
-Ergänze das Smithson Plakat aus der Transform Übung mit Transitions, die du über die Pseudoklasse `:hover` auslöst.
+2. Ergänze das Smithson Plakat aus der Transform Übung mit Transitions, die du über die Pseudoklasse `:hover` auslöst.
+
+<br/>
+3. Mach eine Kopie von Sprint 1 und animiere testweise ein Element, eine Partie usw. über das Pseudoelement `:hover`  und die `transition` Eigenschaften.
