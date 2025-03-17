@@ -1,6 +1,6 @@
 # Git, Github
 ## Überblick 
-<img src="images/git-github.png" width="400"/><br/>
+<img src="images/git-github.jpg" width="400"/><br/>
 Daniel Shiffmans Einführung zu Git, Github: https://www.youtube.com/watch?v=BCQHnlnPusY
 ### Git
 * Git ist ein Open-Source-Tool zur Versionskontrolle, das 2005 von Entwicklern des Linux-Betriebssystems entwickelt wurde: https://git-scm.com/downloads
