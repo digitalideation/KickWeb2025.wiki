@@ -119,10 +119,10 @@ Interaktionen, Transitions, Animationen
 
 
 Aufgabe auf 25.3.:
+* Projektarbeit: Animationen, Interaktionen
 * statische Entwürfe für responsives Verhalten, <a href="https://www.zhdk.ch/studienprojekt/cc2e8648-30d8-4b67-a1ac-1f539ef2ddf0">siehe Beispiele </a>
-* Git, GitHub: eigenes Repository aufsetzen und Projekt dorthin pushen <a href="pdf/Git-Github.pdf" target="_blank">(Anleitung)</a>,  
+* Freiwillig, Git, GitHub: eigenes Repository aufsetzen und Projekt dorthin pushen <a href="pdf/Git-Github.pdf" target="_blank">(Anleitung)</a>,  
 die eigene Repo URL im Slack Channel mitteilen 
-* Projektarbeit: Animationen 
 
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
