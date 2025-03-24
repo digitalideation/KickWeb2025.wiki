@@ -125,4 +125,21 @@ Aufgabe auf 25.3.:
 die eigene Repo URL im Slack Channel mitteilen 
 
 
+## Tag6
+Media Queries, JavaScript
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V6_mediaqueries">Media Queries</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V6_JavaScript">Einstieg JavaScript</a>
+
+
+Aufgabe auf 1. April:
+* Animationen verfeinern
+* Integration von mindestens einem Breakpoint 
+
+## Tag7
+Projektfinish, Integration einer Navigation auf beide Sprints und Impressum, Veröffentlichen: Git, GitHub
+* Beispiele Navigation: https://dariofot.github.io/kickweb/Versionen/Versionen, https://busiii.github.io/KickWeb/
+* Beispiele Impressum/About: https://recapmymusic.netlify.app/ 
+
+
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
