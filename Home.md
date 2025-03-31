@@ -137,8 +137,8 @@ Aufgabe auf 1. April:
 
 ## Tag7
 Projektfinish, Integration einer Navigation auf beide Sprints und Impressum, Veröffentlichen: Git, GitHub
-* Beispiele Navigation: https://dariofot.github.io/kickweb/Versionen/Versionen, https://busiii.github.io/KickWeb/
-* Beispiele Impressum/About: https://recapmymusic.netlify.app/ 
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V7_Git">Git, GitHub</a>
+* <a href="https://github.com/digitalideation/KickWeb2025/wiki/V7_Abschluss">Informationen zur Abgabe, Präsentation</a>
 
 
 
