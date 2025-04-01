@@ -1,6 +1,6 @@
 # Abgabe 
 Die Abgabe besteht aus zwei Teilen:
-1. Abgabe des gesamten Projekts bis <b>Sonntag, 6.4.2025 12:00</b> auf euer individuelles <b>Github Repository</b>. 
+1. Abgabe des gesamten Projekts bis <b>Freitag, 11.4.2025 23:59</b> auf euer individuelles <b>Github Repository</b>. 
 * Erstellt ein File `index.html` auf der obersten Hierarchiestufe eures Repositories und verlinkt dort Sprint_1 und Sprint_2 sowie optional allfällige Varianten.
 * Erstellt im `index.html` einen Absatz About. Darin nennt ihr euren Namen, den Namen des Moduls und des Studiengangs, des Jahrgangs – d.h. den Kontext, in dem das Projekt entstanden ist. Falls ihr von einer Vorlage ausgegangen seid (die meisten von euch), nennt ihr den Namen der Gestalter: in, bzw. die Quelle. 
 2. <b>Screencast im Format 16:9</b>  (z.Bsp. 1440px*810px) der zeigt, wie sich das Projekt auf mindestens zwei Devices darstellt (ihr könnt Google Chrome oder Firefox Bildschirmgrössen testen verwenden) und die Animationen zeigt.  <a href="https://www.dropbox.com/scl/fo/ssrhivyuapsu5ym2dsve6/AA1IRKWDdPa7JGtgL21wGkQ?rlkey=i3h1adj3vdmz51fceenjbjhs1&dl=0">Beispiele</a>
